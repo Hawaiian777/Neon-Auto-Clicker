@@ -29,7 +29,7 @@ dependencies {
 }
 
 application {
-    mainClass.set("com.neon.autoclicker.desktop.MainKt")
+    mainClass.set("com.neon.autoclicker.desktop.AppKt")
     applicationName = "NeonAutoClicker"
     applicationDefaultJvmArgs = listOf("-Xmx256m", "-XX:+UseSerialGC")
 }
@@ -96,7 +96,7 @@ tasks.register("packageWindows") {
             "--icon", pkgDir.file("neon.ico").asFile.absolutePath,
             "--input", libDir.get().asFile.absolutePath,
             "--main-jar", jarName.get(),
-            "--main-class", "com.neon.autoclicker.desktop.MainKt",
+            "--main-class", "com.neon.autoclicker.desktop.AppKt",
             "--add-modules", "java.base,java.desktop,java.logging,jdk.unsupported",
             "--java-options", "-Xmx256m",
             "--java-options", "-XX:+UseSerialGC",

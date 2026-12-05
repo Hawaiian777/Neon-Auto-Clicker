@@ -137,7 +137,7 @@ class App {
         if (exe == null) { main.toast("Couldn't find the app to restart"); return }
         val launcherArgs = if (exe.lowercase().endsWith("java.exe") || exe.lowercase().endsWith("javaw.exe")) {
             // started from a plain Java install (development): pass the same class path
-            "-cp \"${System.getProperty("java.class.path")}\" com.neon.autoclicker.desktop.MainKt"
+            "-cp \"${System.getProperty("java.class.path")}\" com.neon.autoclicker.desktop.AppKt"
         } else null
         controls.hideOverlay()
         try { Prefs.store.flush() } catch (e: Exception) { }
